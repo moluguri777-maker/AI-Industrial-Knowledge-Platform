@@ -255,25 +255,29 @@ Every AI response includes document references to improve transparency and trust
 
 > Add screenshot here
 
----
+---<img width="1886" height="908" alt="image" src="https://github.com/user-attachments/assets/92f13dfe-bf0f-4aec-8b71-697f86f5d953" />
+
 
 ## Document Upload
 
 > Add screenshot here
 
----
+---<img width="1486" height="530" alt="image" src="https://github.com/user-attachments/assets/6c8ccd4e-9e6d-4f5a-941c-cdc58cb70dd1" />
+
 
 ## Knowledge Repository
 
 > Add screenshot here
 
----
+---<img width="473" height="692" alt="image" src="https://github.com/user-attachments/assets/07401776-d7ad-4114-b34b-25a4f650e0a0" />
+
 
 ## AI Chat Interface
 
 > Add screenshot here
 
----
+---<img width="978" height="681" alt="image" src="https://github.com/user-attachments/assets/a18384d8-9eb7-4dfe-9fa6-a8f54ebaf33c" />
+
 
 # 📂 Project Structure
 
