@@ -1,0 +1,63 @@
+{
+    "metadata": {
+        "filename": "KPIT_JD_Andoird_Engineer.pdf",
+        "document_type": "PDF",
+        "title": "Unknown",
+        "author": "Shivkumar Kasture",
+        "creator": "Microsoft\u00ae Word for Microsoft 365",
+        "producer": "Microsoft\u00ae Word for Microsoft 365",
+        "pages": 3
+    },
+    "chunks": [
+        {
+            "id": 1,
+            "length": 500,
+            "text": " \n \nhttps://www.kpit.com/careers/  \n                                      Reimagining Mobility \nwith YOU \n \n \n \n \n \nKPIT is reimagining the future of mobility, forging ahead with group companies and partners to shape \na world that is cleaner, smarter, and safer. \nWith over 25 years of specialized expertise in Mobility, KPIT is accelerating the transformation towards \nSoftware and AI-Defined Vehicles through its advanced solutions, platforms, and products\u2014propelled \nby mobility-infused AI framewo"
+        },
+        {
+            "id": 2,
+            "length": 500,
+            "text": "rks, software craftsmanship, and systems integration mastery. \nVision in Motion \nFueled by 2000+ vehicle production programs and powering 20+ million vehicles on the road with KPIT \nsoftware, our experience is unmatched. At the same time, we push boundaries, developing solutions \nthat enable Mobility OEMs to innovate at speed and scale. \n \nAbout the Role \nThis role is part of KPIT's flagship Vietnam engagement. You will work on production-grade Android \nsystems \u2014 from the kernel to the applicati"
+        },
+        {
+            "id": 3,
+            "length": 500,
+            "text": "on layer \u2014 powering next-generation vehicle software. \n \nTRACK 1 \u2014 AOSP \u2014 Android Open Source Project \n\u25b8 Customize and build AOSP for automotive embedded targets \n\u25b8 Work with Android build system (Soong / Blueprint / Make) \n\u25b8 Develop and debug system services, HAL implementations, JNI interfaces \n\u25b8 Contribute to AAOS (Android Automotive OS) customizations for OEM partners \n\u25b8 Analyze and optimize boot time, memory footprint, and system stability \n\u25b8 Tools: repo, gerrit, adb, systrace, perfetto, an"
+        },
+        {
+            "id": 4,
+            "length": 500,
+            "text": "droid-studio, git \n \nTRACK 2 \u2014 BSP \u2014 Board Support Package & Kernel \n\u25b8 Port and adapt Linux kernel drivers for automotive SoCs (Qualcomm, NXP, Renesas) \n\u25b8 Develop board bring-up: bootloader (U-Boot / ABL), device tree, init scripts \n\u25b8 Write and debug kernel device drivers: I2C, SPI, UART, GPIO, CAN, USB, PCIe \n\u25b8 Maintain platform BSP and coordinate with hardware teams on silicon validation \n\u25b8 Debug using JTAG, serial console, kdump, ftrace, and kernel crash analysis \n\u25b8 Tools: cross-compilers, QE"
+        },
+        {
+            "id": 5,
+            "length": 500,
+            "text": "MU, OpenOCD, oscilloscope fundamentals \nRole: Engineer - Android \n \n \nhttps://www.kpit.com/careers/  \n                                      Reimagining Mobility \nwith YOU \n \nTRACK 3 \u2014 Android App Dev \u2014 Automotive HMI & Services \n\u25b8 Develop production Android applications targeting Android Automotive OS (AAOS) \n\u25b8 Integrate with VHAL (Vehicle Hardware Abstraction Layer) for CAN/LIN data binding \n\u25b8 Build HMI components: instrument cluster, IVI system, HVAC controls, navigation \noverlays \n\u25b8 Implement"
+        },
+        {
+            "id": 6,
+            "length": 500,
+            "text": " MVVM architecture using Jetpack (LiveData, ViewModel, Navigation, \nRoom) \n\u25b8 Collaborate with Vietnam OEM team on feature delivery and bug triage \n\u25b8 Tools: Android Studio, Kotlin, Java, ADB, Espresso, CarAppLibrary \n \nWhat Are we Looking For:  \nTechnical Essentials \n\u25b8 Strong foundation in C and C++ (pointers, memory management, bit manipulation) \n\u25b8 Proficiency in at least one of: Java, Kotlin (for App Dev track) OR C/C++ with Linux (for AOSP/BSP \ntrack) \n\u25b8 Understanding of Operating Systems: pro"
+        },
+        {
+            "id": 7,
+            "length": 500,
+            "text": "cess lifecycle, threads, IPC, memory layout, scheduling \n\u25b8 Data Structures & Algorithms \u2014 ability to solve medium-complexity problems \n\u25b8 Familiarity with Linux command line, Git, and basic shell scripting \n\u25b8 Awareness of Android architecture (even conceptual) \u2014 what each layer does and why \n \nPreferred (Strong Differentiators) \n\u25b8 Personal embedded or Android project (Raspberry Pi, STM32, custom ROM build, AOSP compile) \n\u25b8 Open-source contribution to any Android / Linux / embedded repository on G"
+        },
+        {
+            "id": 8,
+            "length": 500,
+            "text": "itHub \n\u25b8 Internship experience at automotive, semiconductor, IoT, or embedded software firm \n\u25b8 Participation in hackathons, robotics clubs, or systems programming competitions \n\u25b8 Knowledge of CAN bus, AUTOSAR basics, or vehicle software architecture \n\u25b8 Prior exposure to Android Automotive OS, CarAPI, or VHAL (even through self-study) \nRequired Qualifications \nBE/B.Tech in related discipline. \nDesired Attributes \n\u2022 \nWillingness and enthusiasm to relocate internationally to Vietnam from Day 1 \n\u2022 \n"
+        },
+        {
+            "id": 9,
+            "length": 500,
+            "text": "Comfort with ambiguity and a fast-paced, project-driven environment \n\u2022 \nTeam orientation \u2014 you enjoy pair programming, code review, and collaborative problem-solving \n\u2022 \nAbility to work in challenging environments. \n\u2022 \nHigh ownership, adaptability, and resilience. \n\u2022 \nStrong teamwork and communication skills. \n \n \nhttps://www.kpit.com/careers/  \n                                      Reimagining Mobility \nwith YOU \nWhat KPIT Offers \n\u2022 \nOpportunity to work on cutting-edge innovations. \n\u2022 \nStructur"
+        },
+        {
+            "id": 10,
+            "length": 342,
+            "text": "ed training and mentorship. \n\u2022 \nExposure to real-world engineering challenges. \n\u2022 \nCareer growth in a global technology organization. \n \nThere are many exciting things happening at KPIT. Look at our Insights page to read a point of view or \nNewsroom to see where we got featured recently.  \nFor more details on our work, visit: www.kpit.com \n"
+        }
+    ]
+}
