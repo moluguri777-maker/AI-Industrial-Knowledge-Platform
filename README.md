@@ -322,7 +322,7 @@ AI-Industrial-Knowledge-Platform/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/your-username/AI-Industrial-Knowledge-Platform.git
+git clone https://github.com/moluguri777-maker/AI-Industrial-Knowledge-Platform.git
 
 cd AI-Industrial-Knowledge-Platform
 ```
