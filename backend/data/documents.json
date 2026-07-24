@@ -7,42 +7,20 @@
                 "CR",
                 "CRI",
                 "CRN",
-                "CRT",
-                "pump",
-                "suction pipe",
-                "discharge pipe",
-                "bypass",
-                "check valves",
-                "motor",
-                "terminal box",
-                "boiler feed installations",
-                "grease zerks",
-                "air-cooled top",
-                "Cool-Top",
-                "three-phase motors"
+                "CRT"
             ],
-            "departments": [
-                "factory",
-                "authorized service station"
-            ],
-            "personnel": [
-                "qualified electrician"
-            ],
+            "departments": [],
+            "personnel": [],
             "dates": [
                 "24 months",
-                "date of installation",
-                "30 months",
-                "date of manufacture",
-                "installation date",
-                "failure date"
+                "30 months"
             ],
             "standards": [
-                "local regulations",
-                "accepted codes of good practice"
+                "5% phase unbalance"
             ]
         },
         "chunks": 326,
         "status": "Indexed",
-        "summary": "Here's an analysis of the provided document:\n\n---\n\n### 1. Concise Summary (3-5 sentences)\n\nThis document provides comprehensive installation and operating instructions for Grundfos CR, CRI, CRN, and CRT pump series. It details crucial steps from initial shipment inspection, proper installation procedures including electrical connections and piping, through to commissioning and start-up. The instructions also cover essential maintenance for both the pump and motor, troubleshooting common problems, and outline the product's limited warranty terms and conditions. Adherence to these guidelines is emphasized for ensuring safe, efficient, and long-lasting operation of the pumps.\n\n### 2. Key Topics (maximum 6)\n\n1.  Pump Installation & Operation\n2.  Product Warranty & Service\n3.  Maintenance & Troubleshooting\n4.  Electrical Requirements & Motor Protection\n5.  Operating Conditions & Limitations\n6.  Pump Identification & Inspection\n\n### 3. Important Entities (technologies, equipment, organizations, etc.)\n\n*   **GRUNDFOS PUMPS CORPORATION (Grundfos):** The manufacturer.\n*   **CR, CRI, CRN, CRT:** Specific Grundfos pump series covered by the instructions.\n*   **Cool-Top\u00ae:** A specific air-cooled top technology mentioned for pump start-up.\n*   **Motors:** Integral components of the pumps, with specific maintenance and replacement instructions (e.g., three-phase motors).\n*   **Distributor/Dealer:** Points of purchase and initial contact for warranty claims.\n*   **Authorized Service Station:** Locations for warranty service and repairs.\n\n### 4. Key Takeaways\n\n*   **Mandatory Compliance:** Installation and operation must strictly comply with these instructions, local regulations, and accepted codes of good practice.\n*   **Warranty Limitations:** Grundfos offers a 24-month warranty from installation (max 30 months from manufacture), but it's limited to repair/replacement and excludes costs like removal or installation. Damage from abnormal conditions or unauthorized alterations voids the warranty.\n*   **Electrical Safety:** All electrical work must be performed by a qualified electrician to ensure safety and proper function.\n*   **Comprehensive Guidance:** The document provides detailed guidance on every stage of the pump's lifecycle, from initial inspection and precise installation (location, piping, electrical) to commissioning, routine maintenance, and troubleshooting.\n*   **Preventative Maintenance:** Regular motor inspection, lubrication, and preliminary electrical tests are critical for maintaining pump performance and longevity."
+        "summary": "\n\n### 1. Concise Summary  \nThis document provides installation, operation, and warranty guidelines for Grundfos pumps (models CR, CRI, CRN, CRT), with a focus on the CRN-SF model. It outlines warranty terms (24-30 months), emphasizes proper installation to avoid voiding coverage, and details commissioning procedures, including priming and start-up timing for the CRN-SF pump relative to a feed pump. Technical specifications for phase unbalance checks and overload protection settings are also included.  \n\n### 2. Key Topics  \n- Warranty terms and conditions  \n- Installation and commissioning procedures  \n- Operation of CRN-SF pump with feed pump  \n- Phase unbalance detection  \n- Overload protection settings  \n- Safety and maintenance guidelines  \n\n### 3. Important Entities  \n- **Technologies/Equipment**: Grundfos pumps (CR, CRI, CRN, CRT models), CRN-SF pump, feed pump, overload protection, circuit breakers, fuses, phase unbalance worksheets.  \n- **Organizations**: Grundfos Pumps Corporation, Grundfos Holding A/S, Grundfos Canada, Grundfos M\u00e9xico.  \n- **Standards/Procedures**: Phase unbalance tolerance (5%), prepaid freight for warranty claims.  \n\n### 4. Key Takeaways  \n- Proper installation and adherence to manuals are critical to maintain warranty validity.  \n- The CRN-SF pump must start/stop in sync with the feed pump (1+ second delay).  \n- Phase unbalance exceeding 5% may void warranty or cause damage.  \n- Overload protection must match motor specifications to avoid warranty issues.  \n- Defective products require prepaid freight and documentation for warranty claims.\n"
     }
 ]
