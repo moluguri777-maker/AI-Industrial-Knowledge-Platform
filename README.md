@@ -6,7 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange)
-![Gemini](https://img.shields.io/badge/Google-Gemini-red)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4.1-green)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 ---
@@ -51,7 +51,7 @@ It uses:
 - Retrieval-Augmented Generation (RAG)
 - Semantic Search
 - Vector Embeddings
-- Google Gemini LLM
+- OpenAI GPT Models
 
 to provide context-aware answers grounded in the uploaded documents.
 
@@ -96,7 +96,7 @@ Automatically generates:
 - Important Entities
 - Key Takeaways
 
-using Google Gemini.
+using OpenAI GPT models.
 
 ---
 
@@ -188,7 +188,7 @@ Every AI response includes document references to improve transparency and trust
 
                        ▼
 
-            Google Gemini (LLM)
+            OpenAI GPT (LLM)
 
                        │
 
@@ -220,7 +220,7 @@ Every AI response includes document references to improve transparency and trust
 
 ## AI & NLP
 
-- Google Gemini
+- OpenAI API
 - LangChain
 - HuggingFace Embeddings
 
@@ -244,7 +244,7 @@ Every AI response includes document references to improve transparency and trust
 5. Store embeddings in ChromaDB
 6. User asks a question
 7. Relevant chunks are retrieved
-8. Gemini generates context-aware answer
+8. OpenAI generates context-aware answer
 9. Display response with confidence score and citations
 
 ---
@@ -398,9 +398,19 @@ This project is developed for educational and hackathon purposes.
 
 # ⭐ Acknowledgements
 
-- Google Gemini
+- OpenAI
 - LangChain
 - HuggingFace
 - ChromaDB
 - FastAPI
 - React
+
+---
+
+
+# 🔑 Environment Variables
+
+Create a `.env` file inside the backend folder:
+
+```env
+OPENAI_API_KEY=your_api_key
