@@ -6,7 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
 ![React](https://img.shields.io/badge/React-Frontend-61DAFB)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector%20Database-orange)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4.1-green)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-LLM-blue)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
 ---
@@ -51,7 +51,8 @@ It uses:
 - Retrieval-Augmented Generation (RAG)
 - Semantic Search
 - Vector Embeddings
-- OpenAI GPT Models
+- OpenRouter API
+- Large Language Models (LLMs)
 
 to provide context-aware answers grounded in the uploaded documents.
 
@@ -96,7 +97,7 @@ Automatically generates:
 - Important Entities
 - Key Takeaways
 
-using OpenAI GPT models.
+using Large Language Models through OpenRouter.
 
 ---
 
@@ -188,7 +189,7 @@ Every AI response includes document references to improve transparency and trust
 
                        ▼
 
-            OpenAI GPT (LLM)
+            OpenRouter API (LLM)
 
                        │
 
@@ -220,9 +221,10 @@ Every AI response includes document references to improve transparency and trust
 
 ## AI & NLP
 
-- OpenAI API
+- OpenRouter API
 - LangChain
-- HuggingFace Embeddings
+- HuggingFace Embeddings (all-MiniLM-L6-v2)
+- Retrieval-Augmented Generation (RAG)
 
 ## Vector Database
 
@@ -244,7 +246,7 @@ Every AI response includes document references to improve transparency and trust
 5. Store embeddings in ChromaDB
 6. User asks a question
 7. Relevant chunks are retrieved
-8. OpenAI generates context-aware answer
+8. OpenRouter sends the retrieved context to the configured LLM and generates a context-aware response
 9. Display response with confidence score and citations
 
 ---
@@ -398,7 +400,7 @@ This project is developed for educational and hackathon purposes.
 
 # ⭐ Acknowledgements
 
-- OpenAI
+- OpenRouter
 - LangChain
 - HuggingFace
 - ChromaDB
@@ -413,4 +415,4 @@ This project is developed for educational and hackathon purposes.
 Create a `.env` file inside the backend folder:
 
 ```env
-OPENAI_API_KEY=your_api_key
+OPENROUTER_API_KEY=your_api_key
